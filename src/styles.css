@@ -15,6 +15,13 @@ body,
   color: var(--mesh-fg);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 }
+/* The small line with the version stays at the end of the page, not in the middle of a long one. */
+#root,
+.mesh-shell-theme,
+.mesh-app-root {
+  height: auto;
+  min-height: 100dvh;
+}
 
 .sx-targets {
   display: flex;
@@ -64,4 +71,8 @@ body,
 }
 .sx-arrow {
   opacity: 0.5;
+}
+/* The "hide QR" button lies at the top right of this box: the words above the code leave room for it. */
+.mesh-qrx-label {
+  padding-right: 6.5rem;
 }
