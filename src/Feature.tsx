@@ -107,7 +107,8 @@ function Body({ room, config }: { room: YRoom; config: MeshConfig }) {
       <header>
         <h1>six degrees</h1>
         <p className="viral-status">
-          {knownPeers.length} people · {edgeList.length / 2} edges
+          {knownPeers.length} {knownPeers.length === 1 ? "person" : "people"} ·{" "}
+          {edgeList.length / 2} {edgeList.length === 2 ? "edge" : "edges"}
         </p>
       </header>
 
